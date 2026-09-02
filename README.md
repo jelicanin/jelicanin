@@ -1,7 +1,6 @@
 # Milan “Mitch” Jelicanin
 
-Senior Software Architect / Principal Engineer  
-Cloud • APIs • Industrial IoT • UX & Human Interaction Design • Full-Stack
+Human-Centered Software Architect & Full-Stack Engineer | AI Applications, Industrial IoT & Edge-to-Cloud
 
 I design and build scalable, production-grade systems used in real operational environments — manufacturing, fintech, APIs, and enterprise platforms.  
 My work spans system architecture, backend engineering, frontend and UX, Human Interaction Design, IoT/edge systems, and DevOps, with a strong focus on reliability, clarity, and long-term maintainability.
@@ -21,6 +20,9 @@ I care about:
 - UX systems that align tightly with backend and operational constraints
 - Applied GenAI for engineering productivity and decision support
 - Production-ready AI systems with clear boundaries, evaluation, and observability
+- AI application engineering: AI-enabled workflows and integrations with APIs, structured data and human review.
+- Agent-assisted engineering for system analysis, prototyping, documentation and test design.
+- **Production discipline for AI applications**: evaluation, traceability, observability, security and human accountability.
 
 ---
 
